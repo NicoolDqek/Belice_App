@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Jack Daniel's",
+    "slug": "jack_daniels",
+    "image_url": "https://turbologo.com/articles/wp-content/uploads/2020/02/Jack-Daniels-logo-.png.webp"
+  },
+  {
+    "id": 2,
+    "name": "Buchanan's",
+    "slug": "buchanans",
+    "image_url": "https://bodcabodegon.com/wp-content/uploads/2020/06/Buchanans_logo.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Corona",
+    "slug": "corona",
+    "image_url": "https://i.pinimg.com/736x/69/84/2a/69842ae501a32fdda4a1312a56c051c2.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Moët & Chandon",
+    "slug": "moet",
+    "image_url": "https://mir-s3-cdn-cf.behance.net/projects/404/11008759.5480c9a3b85d6.png"
+  },
+  {
+    "id": 5,
+    "name": "Absolut",
+    "slug": "absolut",
+    "image_url": "https://images.unsplash.com/photo-1582819509237-d7c8e5a0db4f?w=800"
+  },
+  {
+    "id": 6,
+    "name": "Bombay Sapphire",
+    "slug": "bombay",
+    "image_url": "https://images.unsplash.com/photo-1575650772417-e6b418b0d9bf?w=800"
+  }
+]

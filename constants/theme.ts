@@ -5,7 +5,7 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
+const tintColorLight = '#700a0a';
 const tintColorDark = '#fff';
 
 export const Colors = {
@@ -51,3 +51,12 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+
+export const IMAGES = {
+  cervezas: require('../assets/images/beer.svg'),
+  destilados: require('../assets/images/destilado.svg'),
+  vinos: require('../assets/images/wine.svg'),
+  cocteles: require('../assets/images/cocktail.svg'),
+  png: require('../assets/images/pngD.webp'),
+  viñedo: require('../assets/images/viñedo.jpeg')
+};

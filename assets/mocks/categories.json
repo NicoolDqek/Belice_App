@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cat-cervezas",
+    "name": "Cervezas",
+    "slug": "cervezas",
+    "icon": "🍺",
+    "bgColor": "#FFC107",
+    "description": "Nacionales, importadas y artesanales",
+    "subcategories": [
+      { "id": "sub-cer-nacional", "name": "Nacionales", "slug": "nacionales" },
+      { "id": "sub-cer-importada", "name": "Importadas", "slug": "importadas" },
+      { "id": "sub-cer-artesanal", "name": "Artesanales", "slug": "artesanales" },
+      { "id": "sub-cer-negra", "name": "Cerveza Negra", "slug": "cerveza-negra" },
+      { "id": "sub-cer-rubia", "name": "Cerveza Rubia / Lager", "slug": "cerveza-rubia" },
+      { "id": "sub-cer-roja", "name": "Cerveza Roja / Amber", "slug": "cerveza-roja" },
+      { "id": "sub-cer-sin-alcohol", "name": "Sin Alcohol", "slug": "sin-alcohol" }
+    ]
+  },
+  {
+    "id": "cat-destilados",
+    "name": "Destilados",
+    "slug": "destilados",
+    "icon": "🥃",
+    "bgColor": "#FF5722",
+    "description": "Whisky, Ron, Tequila, Vodka y Ginebra",
+    "subcategories": [
+      { "id": "sub-dest-whisky", "name": "Whisky / Bourbon", "slug": "whisky" },
+      { "id": "sub-dest-ron", "name": "Ron", "slug": "ron" },
+      { "id": "sub-dest-tequila", "name": "Tequila y Mezcal", "slug": "tequila" },
+      { "id": "sub-dest-vodka", "name": "Vodka", "slug": "vodka" },
+      { "id": "sub-dest-ginebra", "name": "Ginebra", "slug": "ginebra" },
+      { "id": "sub-dest-aguardiente", "name": "Aguardiente", "slug": "aguardiente" },
+      { "id": "sub-dest-brandy", "name": "Brandy y Cognac", "slug": "brandy" }
+    ]
+  },
+  {
+    "id": "cat-vinos",
+    "name": "Vinos",
+    "slug": "vinos",
+    "icon": "🍷",
+    "bgColor": "#9C27B0",
+    "description": "Tintos, blancos y espumosos",
+    "subcategories": [
+      { "id": "sub-vin-tinto", "name": "Vino Tinto", "slug": "vino-tinto" },
+      { "id": "sub-vin-blanco", "name": "Vino Blanco", "slug": "vino-blanco" },
+      { "id": "sub-vin-rosado", "name": "Vino Rosado", "slug": "vino-rosado" },
+      { "id": "sub-vin-espumoso", "name": "Espumosos y Champagne", "slug": "espumosos" },
+      { "id": "sub-vin-jerez", "name": "Jerez y Oporto", "slug": "jerez-oporto" }
+    ]
+  },
+  {
+    "id": "cat-rtd",
+    "name": "Cocteles",
+    "slug": "cocteles",
+    "icon": "🍹",
+    "bgColor": "#E91E63",
+    "description": "Hard Seltzers y tragos en lata",
+    "subcategories": [
+      { "id": "sub-rtd-seltzer", "name": "Hard Seltzers", "slug": "hard-seltzers" },
+      { "id": "sub-rtd-lata", "name": "Cocteles en Lata", "slug": "cocteles-en-lata" },
+      { "id": "sub-rtd-sidra", "name": "Sidras", "slug": "sidras" },
+      { "id": "sub-rtd-sangria", "name": "Sangrías Preparadas", "slug": "sangrias" }
+    ]
+  }
+]
