@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "PetApp",
-    "slug": "PetApp",
+    "name": "Belice",
+    "slug": "Belice",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "petapp",
+    "scheme": "Belice",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "186db8bc-24eb-48c8-9fb7-82d5bbc8c169"
+      }
+    },
+    "owner": "nicoolqek"
   }
 }
